@@ -38,7 +38,7 @@ const Profile = () => {
 
           {/* Info */}
           <div className="flex-1">
-            <h2 className="text-4xl font-bold">Ali Zaidi</h2>
+            <h2 className="text-4xl font-bold">Jack</h2>
 
             <p className="text-indigo-200 text-xl mt-2">Frontend Developer</p>
 

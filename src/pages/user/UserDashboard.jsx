@@ -59,7 +59,7 @@ const UserDashboard = () => {
               </div>
 
               <div>
-                <h3 className="text-2xl font-bold">Ali Zaidi</h3>
+                <h3 className="text-2xl font-bold">Jack</h3>
 
                 <p className="text-slate-300">Frontend Developer</p>
               </div>
